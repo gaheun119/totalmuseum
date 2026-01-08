@@ -1,0 +1,147 @@
+/* main___________________________________________*/
+.main-title{
+	/* border: 1px solid red; */
+  display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+  margin: auto;
+	padding-bottom: 20px;
+}
+
+/* section1 - exhibition___________________________________________*/
+.exhi-banner{  /*배너전체영역*/
+	position:relative;
+	width:1400px;
+	height: 380px;
+	margin: auto;
+	overflow: hidden;
+}
+.exhi-banner .ban{   /*슬라이드영역*/
+	/* border: 1px solid #000; */
+	width: 100%;
+	overflow: hidden;
+	position: absolute;
+	top: 0; left: 0;
+}
+.exhi-banner .ban ul{
+	display: flex;
+	position: relative;  
+}
+.exhi-banner .ban ul li{
+	/* border: 1px solid red; */
+	margin-right: 20px;
+	width: 350px;  
+}
+.exhi-banner .ban ul li a{
+	display: block;
+	width: 100%;
+}
+.exhi-banner .ban ul li img{
+	border: 1px solid #aaa;
+	display: block;
+	width: 350px;
+	height: 220px;
+	object-fit: cover;
+	overflow: hidden;
+}
+.exhi-banner .ban ul li a .txt_box{padding: 20px 0; border-bottom: 1px solid #000;}
+.exhi-banner .ban ul li a .txt_box span{font-size: 20px;}
+
+
+/*좌우버튼*/
+.ban_btn .fa-solid{
+  font-size: 24px;
+  color: #000;
+}
+.ban_btn .ban_left,
+.ban_btn .ban_right{
+	border: 1px solid #000;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  color: #000;
+  background-color: #fff;
+  position: absolute;
+  top: 35%;
+}
+
+.ban_btn .ban_left{left: 10px;}
+.ban_btn .ban_right{right: 10px;}
+.ban_btn .ban_left:hover,
+.ban_btn .ban_right:hover{background-color: #F8FF29;}
+
+
+/* section2 - project___________________________________________*/
+.m-projects .projects{
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.m-projects .projects .project{
+  /* border: 1px solid red; */
+	display: flex;
+  align-items: flex-start;
+	height: 200px;
+  gap: 20px;
+  background: #fff;
+	overflow: hidden;
+	position: relative;
+}
+.m-projects .projects .project .thumb img{
+	border: 1px solid #aaa;
+	display: block;
+	width: 350px;
+	height: 200px;
+	object-fit: cover;
+}
+.project .txt_box{width: 700px;}
+.project .txt_box .date {margin-bottom: 20px;}
+
+/* 오른쪽 버튼 */
+.project .black_btn {
+	position: absolute;
+	right: 0; bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+/* section3 - notice___________________________________________*/
+.main-3{
+	display: flex;
+	gap: 40px;
+	align-items: flex-start;
+}
+.main-noti{flex: 1;}
+.main-noti ul li{
+	border-bottom: 1px solid #000;
+	padding: 10px 0;
+}
+.main-noti ul li:nth-child(1){
+	border-top: 1px solid #000;
+}
+.main-noti ul li a{
+	font-family: 'Pretendard';
+  font-size: 24px;
+  font-weight: 600;
+}
+.main-noti ul li a span{font-size: 20px;}
+
+.main-memb{flex: 1;}
+.main-memb .favor,
+.main-memb .price{
+	display: flex;
+	gap: 40px;
+	border-bottom: 1px solid #000;
+	padding: 10px 0;
+}
+.main-memb .favor{border-top: 1px solid #000;}
+.main-memb .black_btn{
+  margin-top: 10px; 
+  display: flex;
+  justify-content: flex-end;
+}

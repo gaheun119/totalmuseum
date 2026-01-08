@@ -1,0 +1,87 @@
+/*---------- header style ----------*/
+header{ 
+  width: 100%; 
+  position: fixed; 
+  top: 0; left: 0; 
+  height: 100px; 
+  background-color: white; 
+  border-bottom: 2px solid #000;
+  z-index: 1000; 
+} 
+nav{
+  width: 1400px;
+  height: inherit;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav h1 {
+  display: flex;
+  align-items: center; 
+  height: inherit;
+}
+nav h1 img{
+  width: 60px;
+}
+
+nav .gnb{
+  display: flex; 
+}
+.gnb>.main{
+  position: relative;
+  height: 100px;
+  line-height: 100px;
+}
+.gnb>.main>a:last-child{display: inline-block;}
+.gnb>.main>a{
+  position: relative;
+  height: 100px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  color: #919191;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.gnb>.main:not(:last-child)>a:before{
+  content: '';
+  position: absolute;
+  bottom: 35px;
+  left: 0; width: 0;
+  height: 10px;
+  background-color: #F8FF29;
+  z-index: -1;
+  transition: 0.5s;
+}
+.gnb>.main:hover>a{color: #000}
+.gnb>.main:hover>a:before{width: 100%;}
+
+/* sub menu */
+.gnb .gnb-sub{
+	display: none;
+  position: absolute;
+  width: 100%;
+  top: 100%;
+  left: 0;
+	background: #fff;
+  border: 2px solid #000;
+  border-top: none;
+}
+.gnb .gnb-sub li{
+  border-bottom: 1px solid #000;
+  height: 51px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.gnb .gnb-sub li:last-child{border-bottom: none;}
+.gnb .gnb-sub li a{color: #919191;}
+.gnb .gnb-sub li:hover {background:#F8FF29;}
+.gnb .gnb-sub li:hover a{color: #000;}
+
+
+
+
+
+

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Totalmuseum</title>
+  <link rel="shortcut icon" href="image/logo-favi-total.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top 버튼 -->
+  <div class="side-bar">
+    <a href="#"><i class="fa-solid fa-arrow-up"></i></a>
+  </div>
+
+<div id="wrap">
+  <header>
+    <nav>
+      <h1><a href="index.html"><img src="image/logo-total.png" alt="logo"></a></h1>
+      <ul class="gnb">
+        <li class="main first"><a href="exhibition.html">exhibition</a>
+          <ul class="gnb-sub">
+            <li><a href="exhibition.html">current</a></li>
+            <li><a href="exhibition-past.html">past</a></li>
+          </ul>
+        </li>
+        <li class="main"><a href="project.html">project</a></li>
+        <li class="main"><a href="books.html">books</a></li>
+        <li class="main first"><a href="about.html">about</a>
+          <ul class="gnb-sub">
+            <li><a href="about.html">about</a></li>
+            <li><a href="about-visit.html">visit</a></li>
+          </ul>
+        </li>
+        <li class="main"><a href="notice.html">notice</a></li>
+        <li class="main"><a href="login.html"><i class="fa-solid fa-user"></i></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="container">
+    <div class="m-sub">
+      <div class="sub-title ani x_Left">
+        <p>PROJECT</p>
+      </div>
+      <div class="classify-not">
+        <p>Current</p>
+      </div>
+      <div class="c-project">
+        <div class="c-project-img ani x_Left">
+          <img src="image/main-2.jpg" alt="">
+        </div>
+        <div class="c-project-text ani x_Right">
+          <div class="detail-title">2025년 9월의 일(ㄱ)자회</div>
+          <div class="detail-s">TMCA Sunday Book Club</div>
+          <div class="detail">
+            <p>
+              일(ㄱ)자회는 2022년 토탈미술관 기획전시 《비커밍의 기술(Techniques of Becoming)》 연계 워크숍에서 시작되어, 정기 모임으로 자리 잡은 토탈미술관의 예술 독서 커뮤니티입니다.
+            </p>
+            <p>
+              매주 일요일에 진행되는 일(ㄱ)자회는 매달 한 권의 도서를 선정해 미술관에 모여 함께 읽고, 각자의 생각을 자유롭게 나누는 방식으로 운영됩니다. 책을 미리 완독한 뒤 정밀한 해석을 공유하기보다, 느슨하고 유연한 대화 속에서 감상과 질문을 함께 확장해가는 모임입니다
+            </p>
+          </div>
+          <div class="c-project-how">
+            <div class="when">
+              <p>일정</p>
+              <p>자유읽기 | 9월 7일, 14일, 21일(토탈미술관)</p>
+              <p>야외읽기  | 9월 28일(구산동 도서관마을)</p>
+            </div>
+            <div class="black_btn"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdS73IsZpoCMC0gRosjKVFp6cQOSpjrNlV0V-V8_eNi6Be2BA/viewform" class="how">참여신청 | 구글폼 작성</a></div>
+          </div>
+
+
+        </div>
+      </div>
+
+      <div class="classify-not">
+        <p>Past</p>
+      </div>
+
+      <div class="toolbar">
+        <label for="yearFilter" class="label detail">Year</label>
+        <select id="yearFilter" class="select">
+          <option value="all">All</option>
+        </select>
+      </div>
+
+      <div id="projects" class="projects">
+        <a href="#none" class="project ani y_Bottom" data-year="2025">
+          <div class="project-img">
+            <img src="image/pro-Invisible_Horizons.png" alt="">
+          </div>
+          <div class="project-text detail-title">
+            TMCA CineNote | 보이지 않는 수평선: 손구용 감독전
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2025">
+          <div class="project-img">
+            <img src="image/exhi-TSMGO-Canada.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            The Show Must Go On_Canada
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2025">
+          <div class="project-img">
+            <img src="image/pro-focuson4.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            Focus On #4 최찬숙
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2023">
+          <div class="project-img">
+            <img src="image/pro-TSMGO-Homepage.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            The Show Must Go On_Canada
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2023">
+          <div class="project-img">
+            <img src="image/pro-1010_TMCA-complex.png" alt="">
+          </div>
+          <div class="project-text detail-title">
+            TMCA Complex
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2023">
+          <div class="project-img">
+            <img src="image/pro-BPAW3-2023.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            Between Particles and Waves Season3 Round Table
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2020">
+          <div class="project-img">
+            <img src="image/pro-TSMGO-2020.png" alt="">
+          </div>
+          <div class="project-text detail-title">
+            The Show Must Go On x IAP
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2020">
+          <div class="project-img">
+            <img src="image/pro-귀신영화제.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            귀신영화제 2020
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2020">
+          <div class="project-img">
+            <img src="image/pro-three-frog-2020.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            세마리 개구리 식당 2020
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2019">
+          <div class="project-img">
+            <img src="image/pro-TRIALOG.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            TRIALOG 2019
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2019">
+          <div class="project-img">
+            <img src="image/pro-three-frog-2019.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            세마리 개구리 식당 2019
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2019">
+          <div class="project-img">
+            <img src="image/pro-roadshow.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            Roadshow 2019
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2018">
+          <div class="project-img">
+            <img src="image/pro-DBA.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            드림 블라썸 아카데미
+          </div>
+        </a>
+        <a href="#none" class="project ani y_Bottom" data-year="2018">
+          <div class="project-img">
+            <img src="image/pro-three-frog-2018.jpg" alt="">
+          </div>
+          <div class="project-text detail-title">
+            세마리 개구리 식당 2018
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <footer>
+    <div class="footer-content">
+      <div class="footer-1">토탈미술관 서울시 종로구 평창 32길 8</div>
+      <div class="footer-2">TEL 02-379-7037, 3994 / FAX 02-379-0252 <br> info@totalmuseum.org</div>
+      <div class="sns">
+        <a href="https://www.facebook.com/totalmuseumofcontemporaryart/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/totalmuseum/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://blog.naver.com/totalmuseum" target="_blank"><i class="fa-brands fa-blogger-b"></i></a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+  <!-- Script Source -->
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/jquery-ui-1.10.4.custom.min.js"></script>
+  <script src="js/index.js"></script>
+  <script src="js/ani.js"></script>
+</body>
+</html>

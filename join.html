@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Totalmuseum</title>
+  <link rel="shortcut icon" href="image/logo-favi-total.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+<div id="wrap">
+  <header>
+    <nav>
+      <h1><a href="index.html"><img src="image/logo-total.png" alt="logo"></a></h1>
+      <ul class="gnb">
+        <li class="main first"><a href="exhibition.html">exhibition</a>
+          <ul class="gnb-sub">
+            <li><a href="exhibition.html">current</a></li>
+            <li><a href="exhibition-past.html">past</a></li>
+          </ul>
+        </li>
+        <li class="main"><a href="project.html">project</a></li>
+        <li class="main"><a href="books.html">books</a></li>
+        <li class="main first"><a href="about.html">about</a>
+          <ul class="gnb-sub">
+            <li><a href="about.html">about</a></li>
+            <li><a href="about-visit.html">visit</a></li>
+          </ul>
+        </li>
+        <li class="main"><a href="notice.html">notice</a></li>
+        <li class="main"><a href="login.html"><i class="fa-solid fa-user"></i></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="container">
+    <div class="m-sub">
+      <div class="sub-title">
+        <p>MY ACCOUNT</p>
+      </div>
+      <div class="classify">
+        <a href="login.html">Login</a>
+        <a href="join.html" class="now">회원가입</a>
+      </div>
+      <div class="login-title join-title">회원가입</div>
+      <form class="join">
+        <div class="submit detail-title">사이트 이용정보 입력</div>
+        <div class="join-1">
+          <div class="form-join detail-b">
+            <label for="id" class="required">아이디 (필수)</label>
+            <input type="text" id="id" name="id" required>
+          </div>
+        </div>
+        <div class="join-2">
+          <div class="form-join detail-b">
+            <label for="pw" class="required">비밀번호 (필수)</label>
+            <input type="password" id="pw" name="pw" required>
+          </div>
+          <div class="form-join detail-b">
+            <label for="pw_check" class="required">비밀번호 확인 (필수)</label>
+            <input type="password" id="pw_check" name="pw_check" required>
+          </div>
+        </div>
+      </form>
+      <form class="person">
+        <div class="submit detail-title">개인정보 입력</div>
+        <div class="join-3">
+          <div class="form-join detail-b">
+            <label for="name" class="required">이름 (필수)</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-join detail-b">
+            <label for="telephone" class="required">전화번호 (필수)</label>
+            <input type="tel" id="telephone" name="telephone" required>
+          </div>
+          <div class="form-join detail-b">
+            <label for="email">이메일주소</label>
+            <input type="email" id="email" name="email">
+            <div class="email_sub">
+              ※ 이메일을 통한 상품 및 이벤트(할인,혜택 등) 정보수신
+            </div>
+          </div>
+        </div>
+      </form>
+      <div class="join-details detail-b">
+        <div class="join_detail">
+          회원가입 시 수집되는 개인정보는 미술관 서비스 제공 및 운영을 위해서만 사용됩니다. 관람객의 정보는 관련 법령에 따라 안전하게 관리되며, 제3자에게 제공되지 않습니다.
+        </div>
+        <label class="user-check">
+          이용약관 및 개인정보 보호정책 모두 동의합니다.
+          <input type="checkbox" name="event">
+        </label>
+        <div class="big-btn">
+          <a href="login.html" class="cancel">취소</a>
+          <a href="#none" class="join_btn">회원가입하기</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-1">토탈미술관 서울시 종로구 평창 32길 8</div>
+      <div class="footer-2">TEL 02-379-7037, 3994 / FAX 02-379-0252 <br> info@totalmuseum.org</div>
+      <div class="sns">
+        <a href="https://www.facebook.com/totalmuseumofcontemporaryart/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/totalmuseum/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://blog.naver.com/totalmuseum" target="_blank"><i class="fa-brands fa-blogger-b"></i></a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+  <!-- Script Source -->
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/jquery-ui-1.10.4.custom.min.js"></script>
+  <script src="js/index.js"></script>
+
+</body>
+</html>

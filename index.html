@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Totalmuseum</title>
+  <link rel="shortcut icon" href="image/logo-favi-total.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/style.css">
+    <style>
+    html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+    #main{
+      position: relative;
+      width: 1400px;
+      height: 800px;
+      margin: 150px auto 0;
+      padding-bottom: 100px;
+      border-bottom: 2px solid #000;
+    }
+    .swiper{
+      border: 1px solid #000;
+      width: 1200px;
+      height: 100%;
+      margin: 0 auto;
+    }
+    .swiper-slide{
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* 수정 */
+    .swiper-pagination-bullet{
+      width: 10px;
+      height: 10px;
+      background-color: #fff;
+      opacity: 1;
+      border: 1px solid #000;
+    }
+    .swiper-pagination-bullet-active{
+      background: #F8FF29;
+    }
+
+    .swiper-button-next, .swiper-button-prev{
+      border: 1px solid #000;
+      position: relative;
+      top: 0;
+      transform: translateY(-38px);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 40px;
+      color: #000;
+      background-color: #fff;
+    }
+    .swiper-button-next:after, .swiper-button-prev:after{
+      width: 24px;
+      height: 24px;
+      font-size: 24px;
+    }
+    .main-btn{
+      /* border: 1px solid red; */
+      position: absolute;
+      inset: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .swiper-button-next{right: 10px;}
+    .swiper-button-prev{left: 10px;}
+    .swiper-button-disabled{  /*마지막번째가 나올때 이전다음버튼이 바뀜 */
+      opacity: 1 !important;  /* !important ->제일 우선수위 높음 */
+      background-color: rgba(0, 0, 0, 0.4);
+    }
+    .swiper-button-next:hover, 
+    .swiper-button-prev:hover{background-color: #F8FF29;}
+    .swiper-button-next:hover:after, 
+    .swiper-button-prev:hover:after{color: #000;}
+  </style>
+</head>
+<body>
+  
+  <!-- Top 버튼 -->
+  <div class="side-bar">
+    <a href="#"><i class="fa-solid fa-arrow-up"></i></a>
+  </div>
+
+<div id="wrap">
+  <header>
+    <nav>
+      <h1><a href="index.html"><img src="image/logo-total.png" alt="logo"></a></h1>
+      <ul class="gnb">
+        <li class="main first"><a href="exhibition.html">exhibition</a>
+          <ul class="gnb-sub">
+            <li><a href="exhibition.html">current</a></li>
+            <li><a href="exhibition-past.html">past</a></li>
+          </ul>
+        </li>
+        <li class="main"><a href="project.html">project</a></li>
+        <li class="main"><a href="books.html">books</a></li>
+        <li class="main first"><a href="about.html">about</a>
+          <ul class="gnb-sub">
+            <li><a href="about.html">about</a></li>
+            <li><a href="about-visit.html">visit</a></li>
+          </ul>
+        </li>
+        <li class="main"><a href="notice.html">notice</a></li>
+        <li class="main"><a href="login.html"><i class="fa-solid fa-user"></i></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+  <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="image/main-1.jpg" alt=""></div>
+        <div class="swiper-slide"><img src="image/main-2.jpg" alt=""></div>
+        <div class="swiper-slide"><img src="image/main-3.jpg" alt=""></div>
+        <div class="swiper-slide"><img src="image/main-4.png" alt=""></div>
+      </div>
+      <!-- <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div> -->
+      <div class="swiper-pagination"></div>
+    </div>
+    <div class="main-btn">
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </main>
+
+  <section id="container-main">
+    <!-- exhibition -->
+    <div class="m-sub main-exhi">
+      <div class="main-title">
+        <h2 class="ani x_Left">EXHIBITION</h2>
+        <a href="exhibition.html" class="ani x_Right">More ></a>
+      </div>
+      <div class="exhi-banner ani y_Bottom"> 
+        <div class="ban">
+          <ul>
+            <li>
+              <a href="#none">
+                <img src="image/main-1.jpg" alt="">
+                <div class="txt_box">
+                  <h3>《uni form: Broken Twill》</h3>
+                  <div class="date">2025.8.28 - 9.28</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#none">
+                <img src="image/main-4.png" alt="">
+                <div class="txt_box">
+                  <h3>픽셀 김 개인전 <br>《꿈의 공간과 또는 알람의 시간공간》</h3>
+                  <div class="date">2025.6.3 - 12.28</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#none">
+                <img src="image/exhi-TSMGO-Canada.jpg" alt="">
+                <div class="txt_box">
+                  <h3>The Show Must Go On_Canada</h3>
+                  <div class="date">2025.4.15 - 6.27</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#none">
+                <img src="image/exhi-mechanic.jpg" alt="">
+                <div class="txt_box">
+                  <h3>기계적 유희 <span>机械游戏</span></h3>
+                  <div class="date">2024.11.21 - 12.19</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#none">
+                <img src="image/exhi-pack-unpack.png" alt="">
+                <div class="txt_box">
+                  <h3>팩언팩(Pack-Unpack)</h3>
+                  <div class="date">2024.11.1 - 11.14</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#none">
+                <img src="image/exhi-total-support.jpg" alt="">
+                <div class="txt_box">
+                  <h3>TOTAL SUPPORT 2024</h3>
+                  <div class="date">2024.10.16 - 10.16</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#none">
+                <img src="image/exhi-Eco-Art-Festival.jpg" alt="">
+                <div class="txt_box">
+                  <h3>Eco Art Festival: 모두의 셸터</h3>
+                  <div class="date">2024.10.1 - 11.22</div>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#none">
+                <img src="image/exhi-Small-Voice-Big-Sound.png" alt="">
+                <div class="txt_box">
+                  <h3>Small Voice Sounds Big 2024</h3>
+                  <div class="date">2024.9.5 - 10.6</div>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="ban_btn">
+          <a class="ban_left" href="#none"><i class="fa-solid fa-chevron-left"></i></a>
+          <a class="ban_right" href="#none"><i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- project -->
+    <div class="m-sub main-proj">
+      <div class="main-title">
+        <h2 class="ani x_Left">PROJECT</h2>
+        <a href="project.html" class="ani x_Right">More ></a>
+      </div>
+      <div class="m-projects">
+        <div class="projects">
+          <div class="project ani y_Bottom">
+            <a href="#none" class="thumb">
+              <img src="image/main-2.jpg" alt="">
+            </a>
+            <div class="txt_box">
+              <h3><a href="#none">일(ㄱ)자회 TMCA Sunday Book Club</a></h3>
+              <div class="date">2025.9.7, 14, 21, 28 </div>
+              <div class="detail">
+                일(ㄱ)자회 TMCA Sunday Book Club 일(ㄱ)자회는 2022년 토탈미술관 기획전시 《비커밍의 기술(Techniques of Becoming)》 연계 워크숍에서 시작되어, 정기 모임으로 자리 잡은 토탈미술관의 예술 독서 커뮤니티입니다. 매주 일요일에 진행되는 일(ㄱ)자회는 매달 한 권의 도서를 선정해 미술관에 모여 함께 읽고, 각자의 생각을 자유롭게 나누는 방식...
+              </div>
+            </div>
+            <div class="black_btn ani y_Bottom">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdS73IsZpoCMC0gRosjKVFp6cQOSpjrNlV0V-V8_eNi6Be2BA/viewform" target="_blank">참여신청</a>
+            </div>
+          </div>
+          <div class="project ani y_Bottom">
+            <a href="#none" class="thumb">
+              <img src="image/main-4.png" alt="">
+            </a>
+            <div class="txt_box">
+              <h3><a href="#none">픽셀 김 개인전 《꿈의 공간과 또는 알람의 시간공간》</a></h3>
+              <div class="date">2025.6.3 - 12.28</div>
+              <div class="detail">
+                픽셀 김 개인전 《꿈의 공간과 또는 알람의 시간공간》 토탈미술관은 예술을 매개로 지역의 예술 커뮤니티를 개발하고 문화예술 플랫폼을 구축하는 다양한 프로젝트를 진행해왔다. 거제의 아그네스 파크와 협업하여 개최한 연례전시는 지역의 문화예술에 대한 접근성을 높이고, 동시대 예술가의 지역 기반 활동을 활성화하고자 기획되었다. 토탈미술관은 실험적이고...
+              </div>
+            </div>
+            <div class="black_btn ani y_Bottom">
+                <a href="https://agnespark.com/" target="_blank">아그네스 파크 홈페이지</a>
+                <a href="https://www.youtube.com/watch?v=bQmTqR-9Zi0" target="_blank">작가의 작업실 방문하기(영상)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- notice / membership -->
+    <div class="m-sub main-3">
+      <div class="main-noti">
+        <div class="main-title ani x_Left">
+          <h2>NOTICE</h2>
+          <a href="notice.html">More ></a>
+        </div>
+        <ul class="ani y_Bottom">
+          <li>
+            <a href="http://totalmuseum.org/news/%ed%86%a0%ed%83%88%eb%af%b8%ec%88%a0%ea%b4%80-%ec%97%90%eb%93%80%ec%bc%80%ec%9d%b4%ed%84%b0-%eb%aa%a8%ec%a7%91-%ea%b3%b5%ea%b3%a0-2/">토탈미술관 ‘에듀케이터’ 모집 공고
+            </a>
+          </li>
+          <li>
+            <a href="http://totalmuseum.org/news/elementor-12664/">토탈미술관 ‘예비 학예인력’ 모집 공고
+            </a>
+          </li>
+          <li>
+            <a href="http://totalmuseum.org/news/%ed%86%a0%ed%83%88%eb%af%b8%ec%88%a0%ea%b4%80-2025%eb%85%84-%eb%ac%b8%ed%99%94%ec%98%88%ec%88%a0%ea%b8%b0%ea%b4%80-%ec%97%b0%ec%88%98%eb%8b%a8%ec%9b%90-%eb%aa%a8%ec%a7%91/">토탈미술관 ‘2025년 문화예술기관 연수단원’ 모집
+            </a>
+          </li>
+          <li>
+            <a href="http://totalmuseum.org/news/%ed%86%a0%ed%83%88%eb%af%b8%ec%88%a0%ea%b4%80-2025%eb%85%84-%eb%ac%b8%ed%99%94%ec%98%88%ec%88%a0%ea%b8%b0%ea%b4%80-%ec%97%b0%ec%88%98%eb%8b%a8%ec%9b%90-%eb%aa%a8%ec%a7%91/">[모집] 2023예비예술가 성장지원 플랫폼_화원<span>(畵院)</span>:홍연길
+            </a>
+          </li>
+        </ul>
+  
+      </div>
+      <div class="main-memb">
+        <div class="main-title">
+          <h2 class="ani x_Left">MEMBERSHIP</h2>
+        </div>
+        <div class="main-3-txt ani y_Bottom">
+          <div class="favor">
+            <div class="detail-title">혜택</div>
+            <div class="detail">
+              토탈미술관 기획전 및 상설전 동반 1인 무료 입장 및 전시 오프닝 초대 <br>
+              뮤지엄 콘서트 무료 초대 <br>
+              토탈뮤지엄프레스 출판도서 5% 할인 <br>
+              멤버십 전용 TMCA 메일링 서비스
+            </div>
+          </div>
+          <div class="price">
+            <div class="detail-title">가격</div>
+            <div class="detail">₩ 30,000/연</div>
+          </div>
+        </div>
+        <div class="black_btn ani y_Bottom">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfNu3Ev_eAri4diJ1_VsskQZiz8W_W_yov-f3pdek9tLa0W1w/viewform" target="_blank">TMCA Membership 신청하기</a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-1">토탈미술관 서울시 종로구 평창 32길 8</div>
+      <div class="footer-2">TEL 02-379-7037, 3994 / FAX 02-379-0252 <br> info@totalmuseum.org</div>
+      <div class="sns">
+        <a href="https://www.facebook.com/totalmuseumofcontemporaryart/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/totalmuseum/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://blog.naver.com/totalmuseum" target="_blank"><i class="fa-brands fa-blogger-b"></i></a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+  <!-- Script Source -->
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/jquery-ui-1.10.4.custom.min.js"></script>
+  <script src="js/index.js"></script>
+  <script src="js/ani.js"></script>
+
+
+  <!-- main___________________________________ -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      // spaceBetween: 30,
+      centeredSlides: true,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+
+</body>
+</html>

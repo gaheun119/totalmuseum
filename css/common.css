@@ -1,0 +1,249 @@
+/* side-bar___________________________________________*/
+.side-bar{
+  position: fixed;
+  right: 40px;
+  bottom: 40px;
+  z-index: 100;
+}
+.side-bar a{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+	border: 1px solid #000;
+	background: #000;
+  color: #fff;
+  transition: .2s ease;
+}
+
+.side-bar a:hover{
+	transform: translateY(-6px);
+	background-color: #F8FF29;
+	color: #000;
+}
+
+/* font___________________________________________*/
+.gnb a{
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+}
+.gnb li ul.sub a{
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+footer .footer-content{
+  font-family: 'Pretendard';
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+/* 본문 */
+#container-main{scroll-margin-top: 100px;}
+#container{
+  scroll-margin-top: 100px;
+  padding-top: 100px;
+}
+
+.main-title h2{
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+.main-title a{
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.m-sub{
+  width: 1400px;
+  margin: auto;
+  padding: 100px 0;
+  border-bottom: 2px solid #000;
+}
+.sub-title{
+  font-family: "Roboto", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  padding-bottom: 40px;
+}
+.sub-title-kr{
+  font-family: 'Pretendard';
+  font-size: 32px;
+  font-weight: 600;
+  word-break: keep-all;
+}
+
+.m-sub:last-child{
+  border-bottom: none;
+}
+.sec-sub{
+  width: 1400px;
+  margin: auto;
+}
+.sec-sub{border-top: 2px solid #000;}
+
+h3{ /* sub-title */
+  font-family: 'Pretendard';
+  font-size: 24px;
+  font-weight: 700;
+}
+.detail-title{
+  font-family: 'Pretendard';
+  font-size: 24px;
+  font-weight: 600;
+}
+.detail-b-24{
+  font-family: 'Pretendard';
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.date{
+  font-family: 'Pretendard';
+  font-size: 16px;
+  font-weight: 600;
+  color: #919191;
+  margin: 5px 0 0;
+}
+.detail{
+  font-family: 'Pretendard';
+  font-size: 16px;
+  font-weight: 400;
+  color: #000;
+  line-height: 26px;
+  word-break: keep-all;
+}
+.detail-b{
+  font-family: 'Pretendard';
+  font-size: 20px;
+  font-weight: 400;
+  color: #000;
+  line-height: 32px;
+  word-break: keep-all;
+}
+.detail-s{
+  font-family: 'Pretendard';
+  font-size: 16px;
+  font-weight: 400;
+  color: #919191;
+  line-height: 20px;
+  word-break: keep-all;
+}
+
+/* 검정 버튼 */
+.black_btn a{
+  border: 1px solid #000;
+  padding: 10px 8px;
+  font-family: 'Pretendard';
+  font-size: 14px;
+  font-weight: 400;
+  background: #000;
+  color: #fff;
+  display: inline-block;
+  transition: .2s ease;
+}
+.black_btn a:hover{
+  background: #F8FF29;
+  color: #000;
+}
+/* 작은 검정 라벨 */
+.black_label{
+  border: 1px solid #fff;
+  padding: 5px 8px;
+  font-family: 'Pretendard';
+  font-size: 14px;
+  font-weight: 400;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  display: inline-block;
+}
+
+/* Classify */
+.classify{
+  font-family: 'Pretendard';
+  font-size: 20px;
+  font-weight: 600;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #000;
+  display: flex;
+}
+.classify a{
+  border: 1px solid #000;
+  width: calc(1420px/6);
+  padding: 5px 0;
+  text-align: center;
+  position: relative;
+}
+.classify a + a{border-left: none;}
+.classify .now{background-color: #F8FF29;}
+.classify a:before{
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  transform: translateX(-50%);
+  width: 0%;
+  height: 8px;           
+  background: #F8FF29; 
+  z-index: -1;
+  transition: width .3s ease;
+}
+.classify a:hover:before{width: 40%;}
+
+/* 페이지 넘기기 */
+.pagenavi{
+  padding-top: 20px;
+  font-family: 'Pretendard';
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  display: flex;
+  gap: 10px;
+}
+.btn_before, .btn_after, .page_number{
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 24px;
+}
+.btn_before, .btn_after:not(.page_number){
+  border: 1px solid #000;
+  background-color: #fff;
+}
+.page_number{border: 1px solid transparent;}
+.page_number.now{
+  border: 1px solid #000;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 24px;
+  background-color: #F8FF29;
+}
+.page_number:hover{
+  border: 1px solid #000;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 24px;
+  background-color: #F8FF29;
+}
+.btn_before:hover, .btn_after:hover{background-color: #F8FF29;}
+
+
+
+
+/* 본문늘리기 */
+.height{
+  height: 2000px;
+}
